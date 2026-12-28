@@ -14,9 +14,15 @@ The launcher looks for a new version each time it starts and fetches only the pa
 
 ## Playing
 
+- **W A S D**: walk
 - **Mouse**: look around
-- **E, Space or left click**: continue, choose, or use what you are looking at
+- **E**: use what you are looking at. Hold it when the prompt says so. It also continues a conversation, as do Space and left click.
+- **C**: take a photograph, once you have a camera
+- **J or Tab**: open and close the photo album
+- Drawing and wiping glass use the mouse with the left button held. On the bike, hold W to pedal and lean with A and D.
 - **Alt+F4**: quit. Nothing is saved yet, so the story starts again from the beginning.
+
+You can explore each scene in any order. Small dots mark the things you can touch.
 
 ## What you need
 
@@ -26,7 +32,7 @@ The launcher looks for a new version each time it starts and fetches only the pa
 
 ## Known to be unfinished
 
-- Most later scenes have subtitles but no voices.
+- Most scenes, including the radio and voicemail in the opening, have subtitles but no voices.
 - Some pictures on the walls are placeholders.
 - There is no menu, settings screen or saving.
 - The first minutes may stutter while the graphics card prepares.
@@ -37,6 +43,6 @@ Please say which scene you were in and what you had just done. The game's log is
 
 ## Credits
 
-Made with Unreal Engine 5 and MetaHuman, by Epic Games. Evelyn is based on the game's creator, Aspen, whose likeness may not be reused. Voices are generated with ElevenLabs.
+Made with Unreal Engine 5 and MetaHuman, by Epic Games. Genevieve, “Evie”, is based on the game's creator, Aspen, whose likeness may not be reused. Voices are generated with ElevenLabs.
 
 What Remains of Tomorrow uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.

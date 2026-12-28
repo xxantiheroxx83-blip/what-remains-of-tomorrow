@@ -33,6 +33,7 @@ You can explore each scene in any order. Small dots mark the things you can touc
 ## Known to be unfinished
 
 - Most scenes, including the radio and voicemail in the opening, have subtitles but no voices.
+- When drawing, you see the paper but not the hand holding the crayon, and Evie's sleeves don't always match her outfit.
 - Some pictures on the walls are placeholders.
 - There is no menu, settings screen or saving.
 - The first minutes may stutter while the graphics card prepares.
